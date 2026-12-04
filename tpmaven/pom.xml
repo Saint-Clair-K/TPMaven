@@ -178,6 +178,7 @@
                     <phase>prepare-package</phase>
                     <goals>
                         <goal>report</goal>
+                        <goal>prepare-agent</goal>
                     </goals>
                     <configuration>
                         <dataFile>target/jacoco.exec</dataFile>
@@ -212,17 +213,26 @@
         <version>3.0.0</version>
       </plugin>
       <plugin>
-        <groupId>org.jacoco</groupId>
-        <artifactId>jacoco-maven-plugin</artifactId>
-        <reportSets>
-          <reportSet>
-            <reports>
-              <!-- select non-aggregate reports -->
-              <report>report</report>
-            </reports>
-          </reportSet>
-        </reportSets>
+          <groupId>org.jacoco</groupId>
+          <artifactId>jacoco-maven-plugin</artifactId>
+          <version>0.8.12</version>
+          <reportSets>
+              <reportSet>
+                  <reports>
+                      <report>report</report>
+                  </reports>
+              </reportSet>
+          </reportSets>
       </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-pmd-plugin</artifactId>
+        <version>3.26.0</version>
+        <configuration>
+            <linkXref>true</linkXref>
+            <minimumTokens>100</minimumTokens>
+        </configuration>
+        </plugin>
     </plugins>
   </reporting>
 </project>

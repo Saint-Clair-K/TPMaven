@@ -25,12 +25,34 @@ public class TaskManager {
         tasks.add(task);
         logger.info("Nouvelle tache ajoutee {}", task.getTitle());
     }
+ /**
+  * Code mort : Compte le nombre de fois qu'une tâche est présente dans la liste.
+  * @param task
+  */
+    public void countTask(Task task) {
+            for (Task t : tasks) {
+                if (t.equals(task)) {
+                    logger.info("La tache {} est presente dans la liste", task.getTitle());
+                    return;
+                }
+            }
+            logger.warn("La tache {} n'est pas presente dans la liste", task.getTitle());
+    }
 
     /**
      * Récupère la liste des tâches.
      * @return La liste des tâches.
      */
     public List<Task> getTasks() {
+        logger.debug("Recuperation de la liste des {} taches", tasks.size());
+        return tasks;
+    }
+
+   /**
+    * doublon de code : Récupère la liste des tâches.
+    * @return
+    */
+    public List<Task> getTask() {
         logger.debug("Recuperation de la liste des {} taches", tasks.size());
         return tasks;
     }

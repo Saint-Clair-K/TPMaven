@@ -4,3 +4,7 @@
 16:15:22.582 [main] DEBUG fr.esir.omd.ci.TaskManager -- Recuperation de la liste des 1 taches
 16:15:22.587 [main] INFO  fr.esir.omd.ci.TaskManager -- Nouvelle tache ajoutee Faire le TP Maven
 16:15:22.588 [main] DEBUG fr.esir.omd.ci.TaskManager -- Recuperation de la liste des 1 taches
+16:53:43.507 [main] INFO  fr.esir.omd.ci.TaskManager -- Nouvelle tache ajoutee Tester liste de tâches
+16:53:43.522 [main] DEBUG fr.esir.omd.ci.TaskManager -- Recuperation de la liste des 1 taches
+16:53:43.528 [main] INFO  fr.esir.omd.ci.TaskManager -- Nouvelle tache ajoutee Faire le TP Maven
+16:53:43.528 [main] DEBUG fr.esir.omd.ci.TaskManager -- Recuperation de la liste des 1 taches
