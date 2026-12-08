@@ -1,0 +1,4 @@
+#Fri Dec 04 18:34:30 CET 2026
+configuration*?=CE02920870FD12BD85EAB527F176F435B348870C
+module-resource*?\:checkstyle-suppressions.xml=87A92DC878FE64D9F0D4D84571DF3B1ACDD2BFA3
+module-resource*?\:checkstyle-xpath-suppressions.xml=E9A8F806D0584991C72674251CBA540154EA0745
